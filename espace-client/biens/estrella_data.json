@@ -3,11 +3,11 @@
     "text": "La commercialisation se déroule dans de bonnes conditions. Les indicateurs actuels sont cohérents avec le marché. La stratégie en place est maintenue.",
     "noExploitableData": false,
     "phase_active": "90+",
-    "evolution_text": "Appels : stable\nEmails : stable\nVisites effectuées : stable\nOffres : stable\nVues Leboncoin : +21\nFavoris Leboncoin : stable",
+    "evolution_text": "Appels : stable\nEmails : stable\nVisites effectuées : stable\nOffres : stable\nVues Leboncoin : stable\nFavoris Leboncoin : stable",
     "alertes": [
       "❗ Aucune interaction récente"
     ],
-    "generatedAt": "2026-12-06T08:30:36.586Z"
+    "generatedAt": "2026-12-07T06:06:45.300Z"
   },
   "jours_arret_diffusion": 270,
   "stats": {
@@ -32,7 +32,7 @@
   "statut_bien": "en_ligne",
   "_meta": {
     "last_mandat_signe": "2024-03-16",
-    "last_weekly_run": "2026-11-30",
+    "last_weekly_run": "2026-12-07",
     "last_vues_leboncoin_snapshot": 395,
     "has_had_reset": true,
     "last_mise_en_ligne": "2024-04-06",
@@ -47,20 +47,20 @@
     },
     "mise_en_ligne_ref": "2026-09-25",
     "weekly_cumul_base": {
-      "2026-11-23": {
-        "appels": 0,
-        "offres": 0,
-        "vues_leboncoin": 374,
-        "emails": 1,
-        "visites_effectuees": 2,
-        "favoris_leboncoin": 2
-      },
       "2026-11-30": {
         "appels": 0,
         "offres": 0,
         "vues_leboncoin": 395,
         "emails": 1,
         "visites_effectuees": 2,
+        "favoris_leboncoin": 2
+      },
+      "2026-12-07": {
+        "appels": 0,
+        "emails": 1,
+        "visites_effectuees": 2,
+        "offres": 0,
+        "vues_leboncoin": 395,
         "favoris_leboncoin": 2
       }
     },

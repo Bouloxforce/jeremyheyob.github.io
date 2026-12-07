@@ -3,8 +3,8 @@
     "text": "Les indicateurs actuels nécessitent une surveillance attentive. Une phase d’analyse est en cours afin d’objectiver la suite, sans ajustement de stratégie à ce stade.",
     "noExploitableData": false,
     "phase_active": "90+",
-    "evolution_text": "Appels : stable\nEmails : stable\nVisites effectuées : stable\nOffres : stable\nVues Leboncoin : +18\nFavoris Leboncoin : +1",
-    "generatedAt": "2026-12-06T08:30:36.584Z",
+    "evolution_text": "Appels : stable\nEmails : stable\nVisites effectuées : stable\nOffres : stable\nVues Leboncoin : stable\nFavoris Leboncoin : stable",
+    "generatedAt": "2026-12-07T06:06:45.297Z",
     "alertes": [
       "❗ Vues sans contacts",
       "❗ Aucune interaction récente"
@@ -33,14 +33,6 @@
   "statut_bien": "en_ligne",
   "_meta": {
     "weekly_cumul_base": {
-      "2026-11-23": {
-        "appels": 0,
-        "offres": 0,
-        "vues_leboncoin": 324,
-        "emails": 0,
-        "visites_effectuees": 0,
-        "favoris_leboncoin": 4
-      },
       "2026-11-30": {
         "appels": 0,
         "offres": 0,
@@ -48,9 +40,17 @@
         "emails": 0,
         "visites_effectuees": 0,
         "favoris_leboncoin": 5
+      },
+      "2026-12-07": {
+        "appels": 0,
+        "emails": 0,
+        "visites_effectuees": 0,
+        "offres": 0,
+        "vues_leboncoin": 342,
+        "favoris_leboncoin": 5
       }
     },
-    "last_weekly_run": "2026-11-30",
+    "last_weekly_run": "2026-12-07",
     "just_reset": false,
     "mise_en_ligne_initiale": "2026-04-01",
     "mise_en_ligne_ref": "2026-09-25",
