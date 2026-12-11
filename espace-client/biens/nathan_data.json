@@ -504,12 +504,12 @@
   },
   "marche": {
     "taux_credit": {
-      "precedent": 3.59,
+      "moyen": 3.89,
+      "precedent": 3.77,
       "duree": "25 ans",
       "source": "CAFPI – baromètre (taux moyen)",
-      "periode": "2026-11",
-      "moyen": 3.77,
-      "updatedAt": "2026-11-11T13:20:59.224Z"
+      "periode": "2026-12",
+      "updatedAt": "2026-12-11T22:43:54.758Z"
     }
   },
   "dates": {
